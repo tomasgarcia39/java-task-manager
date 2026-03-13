@@ -148,30 +148,6 @@ Tasks List:
 
 ---
 
-## Screenshots
-
-### Menu
-
-![Menu](screenshots/Menu.png)
-
-### Add Task
-
-![Add Task](screenshots/AddTask.png)
-
-### View Tasks
-
-![View Tasks](screenshots/ViewTask.png)
-
-### Complete Task
-
-![Complete Task](screenshots/CompleteTask.png)
-
-### Delete Task
-
-![Delete Task](screenshots/DeleteTask.png)
-
----
-
 ## Future Improvements
 
 * GUI version using JavaFX or Swing
